@@ -170,8 +170,8 @@ tree -L -d2
 .
 ├── gateware
 │   ├── <...>
-│   ├── top.bit (file with final bitstream)
-│   ├── top.v (file with final verilog)
+│   ├── top.bit (file with the final bitstream)
+│   ├── top.v (file with the final verilog)
 │   ├── <...>
 └── software
     ├── bios
