@@ -111,7 +111,7 @@ pip3 install git+https://github.com/enjoy-digital/liteeth.git
 sudo apt install -y libusb-dev libftdi-dev
 ```
 
-And libftd2xx (version 1.4.8) from the [website](https://www.ftdichip.com/Drivers/D2XX.htm):
+Install libftd2xx (version 1.4.8) from the [website](https://www.ftdichip.com/Drivers/D2XX.htm):
 
 2. Download the `xc3sprog` program from [this repository](https://github.com/antmicro/xc3sprog):
 
